@@ -1,2 +1,68 @@
+# ---------- OS ----------
 .DS_Store
-**/.DS_Store
+._*
+Thumbs.db
+
+# ---------- Editors ----------
+.history/            # VS Code Local History extension
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+.idea/
+*.swp
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---------- Nix ----------
+result
+result-*
+.direnv/
+
+# ---------- R ----------
+.Rhistory
+.RData
+.Rproj.user/
+
+# ---------- LaTeX (thesis/) ----------
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.toc
+*.out
+*.synctex.gz
+*.bcf
+*.run.xml
+
+# ---------- Logs / backups ----------
+*.log
+*.bak
+
+# ---------- Large data & binaries ----------
+# MATLAB quarterly data (~4 MB each) — keep out of git, document how to fetch it
+*.mat
+*.npz
+*.zip
+*.sav
+*.exe
+# Scraped pages
+*_scrape.html
